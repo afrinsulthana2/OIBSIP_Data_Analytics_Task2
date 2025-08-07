@@ -55,5 +55,4 @@ Implemented and compared three classification algorithms:
 - Random Forest generally outperformed other models in terms of stability and accuracy.
 - Provided insights into the most influential factors affecting wine quality.
 
-## Folder Structure
 
